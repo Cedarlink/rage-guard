@@ -41,6 +41,8 @@ def unpack_postgres(version, folder):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--postgres", required=True, choices=ARCHIVES)
+    parser.add_argument("--python", type=Path, default=Path(sys.executable),
+                        help="Python interpreter under test")
     parser.add_argument("--output", required=True, type=Path)
     args = parser.parse_args()
     if platform.system() != "Windows" or platform.machine().lower() not in {"amd64", "x86_64"}:
@@ -53,14 +55,16 @@ def main():
     with tempfile.TemporaryDirectory(prefix="rage-guard-pg-") as scratch:
         folder = Path(scratch)
         bin_dir = unpack_postgres(args.postgres, folder)
-        server = subprocess.check_output([bin_dir / "postgres.exe", "--version"], env=env, text=True).strip()
+        # Keep PostgreSQL libraries ahead of other runner libraries for fixture processes.
+        pg_env = dict(env, PATH=os.pathsep.join((str(bin_dir), env["PATH"])))
+        server = subprocess.check_output([bin_dir / "postgres.exe", "--version"], env=pg_env, text=True).strip()
         if not re.fullmatch(rf"postgres \(PostgreSQL\) {re.escape(args.postgres)}(?:\s.*)?", server):
             raise RuntimeError("Unexpected PostgreSQL fixture version")
         print(server, flush=True)
         data = folder / "data"
         ctl = [bin_dir / "pg_ctl.exe", "-D", data]
         subprocess.run([bin_dir / "initdb.exe", "-D", data, "--username=postgres",
-                        "--auth=trust", "--no-locale", "--encoding=UTF8"], env=env, check=True)
+                        "--auth=trust", "--no-locale", "--encoding=UTF8"], env=pg_env, check=True)
         with socket.socket() as listener:
             listener.bind(("127.0.0.1", 0))
             port = listener.getsockname()[1]
@@ -68,18 +72,18 @@ def main():
         log = folder / "postgresql.log"
         try:
             subprocess.run([*ctl, "-l", log, "-o", f"-h 127.0.0.1 -p {port}", "-w", "start"],
-                           env=env, check=True)
+                           env=pg_env, check=True)
             # pg_ctl waits for this temporary cluster before the harness connects.
             evidence = folder / "cell.json"
             dsn = f"host=127.0.0.1 port={port} dbname=postgres user=postgres connect_timeout=5"
             subprocess.run(
-                [sys.executable, harness, "--platform", "windows-x64", "--python", sys.executable,
+                [sys.executable, harness, "--platform", "windows-x64", "--python", args.python.resolve(),
                  "--one-python", "--live-disposable", "--output", evidence],
                 env=dict(env, RAGE_GUARD_TEST_DATABASE_URL=dsn), check=True,
             )
         finally:
             if (data / "postmaster.pid").exists():
-                subprocess.run([*ctl, "-m", "fast", "-w", "stop"], env=env, check=True)
+                subprocess.run([*ctl, "-m", "fast", "-w", "stop"], env=pg_env, check=True)
 
         result = json.loads(evidence.read_text(encoding="utf-8"))
         result["postgresql"] = {
@@ -87,6 +91,7 @@ def main():
             "server_os": f"{platform.system()} {platform.release()}",
             "machine": platform.machine().lower(),
             "fixture": "disposable loopback",
+            "fixture_python": platform.python_version(),
             "binary_archive_sha256": ARCHIVES[args.postgres],
         }
         args.output.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")

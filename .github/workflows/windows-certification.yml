@@ -7,6 +7,11 @@ on:
         type: boolean
         required: true
         default: false
+      python_minors:
+        description: JSON list of Python minors to certify
+        type: string
+        required: true
+        default: '["3.11","3.12","3.13"]'
 permissions:
   contents: read
 jobs:
@@ -18,7 +23,7 @@ jobs:
       fail-fast: false
       max-parallel: 1
       matrix:
-        python: ['3.11', '3.12', '3.13']
+        python: ${{ fromJSON(inputs.python_minors) }}
         postgres: ['15.20', '16.16', '17.12']
     steps:
       - name: Require a native x64 runner
@@ -27,11 +32,24 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           persist-credentials: false
-      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+      - name: Install Python under test
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        id: target-python
         with:
           python-version: ${{ matrix.python }}
           architecture: x64
-      - run: python scripts/certify_windows_postgres.py --postgres ${{ matrix.postgres }} --output native-windows.json
+          update-environment: false
+      - name: Set up PostgreSQL fixture launcher
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+          architecture: x64
+      - name: Certify Windows and PostgreSQL
+        env:
+          CERTIFICATION_PYTHON: ${{ steps.target-python.outputs.python-path }}
+        run: >-
+          python scripts/certify_windows_postgres.py --postgres ${{ matrix.postgres }}
+          --python "$env:CERTIFICATION_PYTHON" --output native-windows.json
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: native-windows-py${{ matrix.python }}-pg${{ matrix.postgres }}
