@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-05",
+  "pypi_public_project_endpoint_status": 404,
+  "github_public_repository_endpoint_status": 404,
+  "name_reservation_verified": false,
+  "repository_owner_permission_verified": false,
+  "disclosure_enabled_verified": false,
+  "published": false,
+  "note": "Public GET only; 404 does not prove name reservability or absence of private repository.",
+  "rechecked_on": "2026-12-13",
+  "pypi_simple_index_status": 404,
+  "github_private_vulnerability_reporting_endpoint_status": 404,
+  "query_authentication": "unauthenticated",
+  "openai_official_pages_status": [
+    200,
+    200
+  ]
+}

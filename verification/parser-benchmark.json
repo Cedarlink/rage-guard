@@ -1,0 +1,182 @@
+{
+  "versions": {
+    "pglast": "7.25",
+    "sqlglot": "30.40.0",
+    "sqlparse": "0.6.1",
+    "pgsql-parser": "18.4.10"
+  },
+  "node_batch_wall_ms_including_startup": 1541.25,
+  "cases": [
+    {
+      "case": "table drop",
+      "expected": "MIG001",
+      "pglast": "MIG001",
+      "pgsql_parser": "MIG001",
+      "sqlglot_node_types": [
+        "Drop"
+      ],
+      "sqlparse_statements": 1
+    },
+    {
+      "case": "database drop",
+      "expected": "MIG001",
+      "pglast": "MIG001",
+      "pgsql_parser": "MIG001",
+      "sqlglot_node_types": [
+        "Drop"
+      ],
+      "sqlparse_statements": 1
+    },
+    {
+      "case": "truncate",
+      "expected": "MIG001",
+      "pglast": "MIG001",
+      "pgsql_parser": "MIG001",
+      "sqlglot_node_types": [
+        "TruncateTable"
+      ],
+      "sqlparse_statements": 1
+    },
+    {
+      "case": "index",
+      "expected": "MIG002",
+      "pglast": "MIG002",
+      "pgsql_parser": "MIG002",
+      "sqlglot_node_types": [
+        "Create"
+      ],
+      "sqlparse_statements": 1
+    },
+    {
+      "case": "concurrent index",
+      "expected": "",
+      "pglast": "",
+      "pgsql_parser": "",
+      "sqlglot_node_types": [
+        "Create"
+      ],
+      "sqlparse_statements": 1
+    },
+    {
+      "case": "disable RLS",
+      "expected": "MIG003",
+      "pglast": "MIG003",
+      "pgsql_parser": "MIG003",
+      "sqlglot_node_types": [
+        "Command"
+      ],
+      "sqlparse_statements": 1
+    },
+    {
+      "case": "remove FORCE",
+      "expected": "MIG003",
+      "pglast": "MIG003",
+      "pgsql_parser": "MIG003",
+      "sqlglot_node_types": [
+        "Command"
+      ],
+      "sqlparse_statements": 1
+    },
+    {
+      "case": "drop column",
+      "expected": "MIG004",
+      "pglast": "MIG004",
+      "pgsql_parser": "MIG004",
+      "sqlglot_node_types": [
+        "Alter"
+      ],
+      "sqlparse_statements": 1
+    },
+    {
+      "case": "change type",
+      "expected": "MIG004",
+      "pglast": "MIG004",
+      "pgsql_parser": "MIG004",
+      "sqlglot_node_types": [
+        "Alter"
+      ],
+      "sqlparse_statements": 1
+    },
+    {
+      "case": "set not null",
+      "expected": "MIG004",
+      "pglast": "MIG004",
+      "pgsql_parser": "MIG004",
+      "sqlglot_node_types": [
+        "Alter"
+      ],
+      "sqlparse_statements": 1
+    },
+    {
+      "case": "policy",
+      "expected": "",
+      "pglast": "",
+      "pgsql_parser": "",
+      "sqlglot_node_types": [
+        "Command"
+      ],
+      "sqlparse_statements": 1
+    },
+    {
+      "case": "dollar quote",
+      "expected": "",
+      "pglast": "",
+      "pgsql_parser": "",
+      "sqlglot_node_types": [
+        "Command"
+      ],
+      "sqlparse_statements": 1
+    },
+    {
+      "case": "comment and UTF-8",
+      "expected": "MIG001",
+      "pglast": "MIG001",
+      "pgsql_parser": "MIG001",
+      "sqlglot_node_types": [
+        "Select",
+        "Drop"
+      ],
+      "sqlparse_statements": 2
+    },
+    {
+      "case": "quoted identifier",
+      "expected": "",
+      "pglast": "",
+      "pgsql_parser": "",
+      "sqlglot_node_types": [
+        "Command"
+      ],
+      "sqlparse_statements": 1
+    },
+    {
+      "case": "nested comment",
+      "expected": "",
+      "pglast": "",
+      "pgsql_parser": "",
+      "sqlglot_node_types": [
+        "Select"
+      ],
+      "sqlparse_statements": 1
+    },
+    {
+      "case": "invalid syntax",
+      "expected": null,
+      "pglast": null,
+      "pgsql_parser": null,
+      "sqlglot_node_types": [],
+      "sqlparse_statements": 1
+    },
+    {
+      "case": "broken quote",
+      "expected": null,
+      "pglast": null,
+      "pgsql_parser": null,
+      "sqlglot_node_types": [],
+      "sqlparse_statements": 1
+    }
+  ],
+  "existing_migration_tests_via_node_adapter": {
+    "exit_code": 1,
+    "output": "..........F                                                              [100%]\n=================================== FAILURES ===================================\n___________________________ test_utf8_statement_line ___________________________\n\n    def test_utf8_statement_line():\n        sql = \"SELECT '\u00e9\u00e9\u00e9\u00e9';\\nDROP TABLE x;\\nSELECT 1;\"\n>       assert migrations(sql, \"x\")[0].line == 1  # statement begins at preceding newline\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE       AssertionError: assert 2 == 1\nE        +  where 2 = Finding(rule='MIG001', severity='high', location='x', line=2, message='Destructive schema or data operation.', remediation='Stage removal, verify backups and review dependencies.').line\n\ntests/test_hardening.py:138: AssertionError\n=========================== short test summary info ============================\nFAILED tests/test_hardening.py::test_utf8_statement_line - AssertionError: as...\n1 failed, 10 passed, 31 deselected in 1.71s\n"
+  }
+}

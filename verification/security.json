@@ -1,0 +1,34 @@
+{
+  "dependency_packages": 63,
+  "dependency_vulnerabilities": 0,
+  "bandit_findings": 0,
+  "secret_findings": {
+    ".github/workflows/ci.yml": [
+      {
+        "type": "Secret Keyword",
+        "line": 16
+      },
+      {
+        "type": "Basic Auth Credentials",
+        "line": 31
+      }
+    ]
+  },
+  "sarif_schema_validation": "Passed against SARIF 2.1.0 JSON schema: finding plus skipped-file notification",
+  "rechecked_on": "2026-12-13",
+  "dependency_audit_skipped": [
+    "rage-guard"
+  ],
+  "clean_install_runtime": {
+    "pglast": "7.25",
+    "psycopg": "3.3.10",
+    "psycopg-binary": "3.3.10",
+    "typing-extensions": "4.16.0"
+  },
+  "clean_install_runtime_known_vulnerabilities": 0,
+  "bandit_scope": [
+    "src",
+    "scripts"
+  ],
+  "secret_scan_review": "Disposable CI password references and generated SHA-256 source digests."
+}

@@ -1,0 +1,40 @@
+name: Native Windows x64 certification
+on:
+  workflow_dispatch:
+    inputs:
+      included_usage_confirmed:
+        description: Owner confirmed included Windows runner usage for this run
+        type: boolean
+        required: true
+        default: false
+permissions:
+  contents: read
+jobs:
+  native:
+    if: inputs.included_usage_confirmed && github.ref_name == github.event.repository.default_branch
+    runs-on: windows-2025
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        python: ['3.11', '3.12', '3.13']
+        postgres: ['15.20', '16.16', '17.12']
+    steps:
+      - name: Require a native x64 runner
+        if: runner.arch != 'X64'
+        run: exit 1
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: ${{ matrix.python }}
+          architecture: x64
+      - run: python scripts/certify_windows_postgres.py --postgres ${{ matrix.postgres }} --output native-windows.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-windows-py${{ matrix.python }}-pg${{ matrix.postgres }}
+          path: native-windows.json
+          if-no-files-found: error
+          retention-days: 1

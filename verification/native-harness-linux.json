@@ -1,0 +1,23 @@
+{
+  "scope": "offline native",
+  "os_release": "6.18.64",
+  "results": [
+    {
+      "system": "Linux",
+      "machine": "x86_64",
+      "python": "3.12.14",
+      "implementation": "CPython",
+      "minor": [
+        3,
+        12
+      ],
+      "tests": 56,
+      "skips": 0,
+      "status": "pass",
+      "artifacts": {
+        "rage_guard-0.1.0-py3-none-any.whl": "a71c2c36cfff14463951cda4b0be7596e9793c7220a8e768533b846bdd1d3c71",
+        "rage_guard-0.1.0.tar.gz": "2819d1fa56dd436bdfe594808db236c07d7c90b7ff33c9de551e20560fa23291"
+      }
+    }
+  ]
+}

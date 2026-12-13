@@ -1,0 +1,18 @@
+name: Bug report
+description: Report a non-security defect with a synthetic example
+body:
+  - type: markdown
+    attributes:
+      value: Report vulnerabilities privately using SECURITY.md. Remove credentials, private names and customer data.
+  - type: textarea
+    id: environment
+    attributes:
+      label: RAGE GUARD version, OS, Python and database version
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Expected result, observed result and synthetic reproduction
+    validations:
+      required: true

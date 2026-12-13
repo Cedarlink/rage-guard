@@ -1,0 +1,64 @@
+{
+  "node": "v24.22.3",
+  "platform": "linux",
+  "architecture": "x64",
+  "grammar": 180006,
+  "dependency_tree": [
+    {
+      "name": "@pgsql/quotes",
+      "version": "18.2.7",
+      "license": "MIT",
+      "integrity": "sha512-XChWDlMX4VxrlfDcO78loHJre5fHDN+u14gUK9scvUX3ZqX7ZuCEqdulnBr/6MNBRkb764zBkXxKDtdkGur0wQ=="
+    },
+    {
+      "name": "@pgsql/types",
+      "version": "18.0.0",
+      "license": "MIT",
+      "integrity": "sha512-jtAY4JU7jdVYZ/Vv3zlZqVP+FRWZokyCLKPPCnAApiaJAElpyyiMC3HRiquBu29kSrVs+rkqZD50SUIb/zyEGw=="
+    },
+    {
+      "name": "libpg-query",
+      "version": "18.3.0",
+      "license": "MIT",
+      "integrity": "sha512-JHoTTsuDC85VBQj74iUo61+k74dNU/ef/s3nTPnld7wX+jPUq8oNrAPi1g+CNtj0TK8YoRTQn9ROPGN4/RGVsQ=="
+    },
+    {
+      "name": "pgsql-deparser",
+      "version": "18.5.10",
+      "license": "MIT",
+      "integrity": "sha512-hHkpP7n22TMLy8r6DjGcuih4CEF6OQyhR20GrjtGYxfutf0CAoIPuHkGHnMpwlV1CqkAv6SbmzyxLbVSj5tHGw=="
+    },
+    {
+      "name": "pgsql-parser",
+      "version": "18.4.10",
+      "license": "MIT",
+      "integrity": "sha512-LilZh0ExCS6A1mq/XcDjsEpkvn+WaIcUS7KUI2DVP2j2Wj53WhFjryumOk4au5wHt4QA5Xf7hDhGfibkttFuSg=="
+    }
+  ],
+  "wasm_size": 1700781,
+  "wasm_sha256": "a25bef317620a7862466edf1fad148bb03b7e1514ff2eedd5032fc591ded4bc0",
+  "blocked_network_calls": 0,
+  "cold_first_parse_ms": 83.49602800000001,
+  "warm_500_parses_ms": 19.632339,
+  "accepts_postgresql_18_virtual_column": true,
+  "pglast_warm_500_parses_ms": 1.2444459998732782,
+  "pglast_accepts_postgresql_18_virtual_column": false,
+  "offset_contract": {
+    "unit": "UTF-8 bytes from start of SQL in both parsers",
+    "pglast": "RawStmt starts after previous delimiter, potentially at leading trivia",
+    "pgsql-parser": "Observed PostgreSQL 18 parser starts at first SQL token",
+    "accented_fixture": {
+      "pglast": 18,
+      "pgsql-parser": 19,
+      "python_codepoint_token_index": 15,
+      "javascript_utf16_token_index": 15
+    },
+    "emoji_fixture": {
+      "pglast": 14,
+      "pgsql-parser": 15,
+      "python_codepoint_token_index": 12,
+      "javascript_utf16_token_index": 13
+    }
+  },
+  "scope": "Linux x64, installed dependencies, JavaScript networking entry points blocked. Single short sample; timings exclude Python-to-Node IPC for the warm loop."
+}

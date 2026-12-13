@@ -1,0 +1,23 @@
+{
+  "branch_history": "Unborn repository; git fsck and object inventory found no commits or Git objects.",
+  "source_review": "Release tree reviewed with detect-secrets, path and URL inventory and artifact manifest validation. Findings were synthetic CI credentials, prior security metadata and integrity hashes. No proprietary assets, private infrastructure references or production credentials identified.",
+  "rights": "Owner chose GPL-3.0-or-later subject to rights confirmation. File provenance reviewed; owner attestation outstanding.",
+  "gnu_license_terms": "GPL-3 text from the system common licenses matched SPDX terms after typography normalization.",
+  "github": {
+    "authenticated_account_matches_target_namespace": true,
+    "target_namespace_type": "User",
+    "target_visible": false,
+    "create_permission_verified": false,
+    "included_actions_allowance_verified": false
+  },
+  "pypi": {
+    "public_simple_index_http_status": 404,
+    "name_acceptance_verified": false
+  },
+  "offline_regression": {
+    "passed": 56,
+    "database_tests_deselected": 2
+  },
+  "local_mac_attached": false,
+  "hosted_supabase_created": false
+}

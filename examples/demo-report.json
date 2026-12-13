@@ -1,0 +1,15 @@
+{
+  "tool": "RAGE GUARD",
+  "schema_version": 1,
+  "findings": [
+    {
+      "rule": "MIG003",
+      "severity": "high",
+      "location": "migrations/example_review.sql",
+      "line": 1,
+      "message": "Migration weakens row security.",
+      "remediation": "Retain RLS and review intentional owner bypass."
+    }
+  ],
+  "skipped": []
+}

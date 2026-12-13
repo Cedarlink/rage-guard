@@ -1,0 +1,33 @@
+{
+  "upstream_image": "supabase/postgres:15.8.1.085",
+  "amd64_manifest_digest": "sha256:caae3d066f437332d593011e3e7ecf78ab005ce9b89378efd53f97f0410563ad",
+  "flattened_image_id": "sha256:a370c5daae7acba6e5eb7c93d583520814c7551d03a660d51aef4cf4c3a59ccf",
+  "method": "Verified upstream layer SHA256; applied OCI whiteouts; streamed final filesystem to docker import preserving config",
+  "server_version": "15.8",
+  "official_objects": [
+    "auth.uid()",
+    "anon",
+    "authenticated",
+    "service_role"
+  ],
+  "runs": [
+    {
+      "python": "Python 3.11.18",
+      "exit_code": 0,
+      "output": "........................................                                 [100%]\n40 passed in 0.95s\n"
+    },
+    {
+      "python": "Python 3.12.14",
+      "exit_code": 0,
+      "output": "........................................                                 [100%]\n40 passed in 0.92s\n"
+    },
+    {
+      "python": "Python 3.13.5",
+      "exit_code": 0,
+      "output": "........................................                                 [100%]\n40 passed in 1.06s\n"
+    }
+  ],
+  "supabase_specific_check": "PASS: official auth.uid JWT subject, authenticated tenant isolation, least-privilege catalog audit with no false positive on tenant policy",
+  "runtime": "Official image filesystem under PRoot 5.4.0; official entrypoint/migrations; loopback-only disposable database. Docker VFS full-copy startup exhausted disk, so PRoot avoided that copy.",
+  "whiteout_check": "108741 paths; verified deletion/ownership mapping"
+}

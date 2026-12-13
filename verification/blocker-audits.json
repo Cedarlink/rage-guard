@@ -1,0 +1,112 @@
+{
+  "python_dependency_audit_checked": 12,
+  "python_known_vulnerabilities": [],
+  "python_dependency_audit_skipped": [
+    "rage-guard"
+  ],
+  "npm_evaluation_tree_audit": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "total": 0
+  },
+  "runtime_bandit_findings": 0,
+  "helper_bandit_findings": [
+    [
+      "B404",
+      "LOW",
+      "scripts/benchmark_parsers.py"
+    ],
+    [
+      "B607",
+      "LOW",
+      "scripts/benchmark_parsers.py"
+    ],
+    [
+      "B603",
+      "LOW",
+      "scripts/benchmark_parsers.py"
+    ],
+    [
+      "B607",
+      "LOW",
+      "scripts/benchmark_parsers.py"
+    ],
+    [
+      "B603",
+      "LOW",
+      "scripts/benchmark_parsers.py"
+    ],
+    [
+      "B404",
+      "LOW",
+      "scripts/certify_native.py"
+    ],
+    [
+      "B603",
+      "LOW",
+      "scripts/certify_native.py"
+    ],
+    [
+      "B603",
+      "LOW",
+      "scripts/certify_native.py"
+    ],
+    [
+      "B405",
+      "LOW",
+      "scripts/certify_native.py"
+    ],
+    [
+      "B314",
+      "MEDIUM",
+      "scripts/certify_native.py"
+    ],
+    [
+      "B603",
+      "LOW",
+      "scripts/certify_native.py"
+    ],
+    [
+      "B404",
+      "LOW",
+      "scripts/run_hosted_check.py"
+    ],
+    [
+      "B603",
+      "LOW",
+      "scripts/run_hosted_check.py"
+    ],
+    [
+      "B404",
+      "LOW",
+      "scripts/smoke_wheel.py"
+    ],
+    [
+      "B603",
+      "LOW",
+      "scripts/smoke_wheel.py"
+    ],
+    [
+      "B603",
+      "LOW",
+      "scripts/smoke_wheel.py"
+    ],
+    [
+      "B603",
+      "LOW",
+      "scripts/smoke_wheel.py"
+    ]
+  ],
+  "helper_review": "Known explicit subprocesses and XPath inspection of local pytest evidence; no subprocess receives raw SQL or credentials in argv.",
+  "spdx_schema": "Both SPDX 2.3 inventories validated with internally resolvable relationships.",
+  "supabase_fixture_parser_validation": "22 SQL statements parsed. Hosted fixture has not executed.",
+  "local_transport": "Expanded loopback probe passed on disposable PostgreSQL 17. Hosted target validation rejected loopback with exit 2.",
+  "public_endpoints": {
+    "github_repository": 404,
+    "pypi_normalized_simple_index": 404
+  },
+  "supabase_public_free_plan": "Two Free projects documented. Dashboard account availability unverified."
+}

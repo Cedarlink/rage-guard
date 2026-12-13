@@ -1,0 +1,57 @@
+{
+  "scope": "live disposable",
+  "os_release": "27.2.0",
+  "results": [
+    {
+      "system": "Darwin",
+      "machine": "arm64",
+      "python": "3.11.14",
+      "implementation": "CPython",
+      "minor": [
+        3,
+        11
+      ],
+      "tests": 58,
+      "skips": 0,
+      "status": "pass",
+      "artifacts": {
+        "rage_guard-0.1.0-py3-none-any.whl": "e5a26980be4cdba11279b83761725d46b549b72514b8afe5668412e6760fa068",
+        "rage_guard-0.1.0.tar.gz": "03b331e4ede69a17d51e488f2cca545e670da112cdd661cfba9becea0429f8e1"
+      }
+    },
+    {
+      "system": "Darwin",
+      "machine": "arm64",
+      "python": "3.12.16",
+      "implementation": "CPython",
+      "minor": [
+        3,
+        12
+      ],
+      "tests": 58,
+      "skips": 0,
+      "status": "pass",
+      "artifacts": {
+        "rage_guard-0.1.0-py3-none-any.whl": "4250c3b24e6f385c2803a18bfdc0beb9d774513051d110ab559b1931baade01d",
+        "rage_guard-0.1.0.tar.gz": "a3f8d6f4a95f5a4a8a316d1be8b66a48f9abfbca6903bc5cce9c28803824e080"
+      }
+    },
+    {
+      "system": "Darwin",
+      "machine": "arm64",
+      "python": "3.13.9",
+      "implementation": "CPython",
+      "minor": [
+        3,
+        13
+      ],
+      "tests": 58,
+      "skips": 0,
+      "status": "pass",
+      "artifacts": {
+        "rage_guard-0.1.0-py3-none-any.whl": "668d0042c4611048f534b6c1acb5cf12421a5e73a42dfafddf809bc4f222c74c",
+        "rage_guard-0.1.0.tar.gz": "4599f70364cab07b85c3489000a7b740664f67dff82f2f8f6d5c2d295eec6e97"
+      }
+    }
+  ]
+}

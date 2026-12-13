@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "rage-guard"
+version = "0.1.0"
+description = "RAGE LABS security auditing for PostgreSQL and Supabase"
+maintainers = [{name = "RAGE LABS"}]
+requires-python = ">=3.11"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE", "COPYRIGHT.md", "THIRD_PARTY_NOTICES.md", "LICENSES/MIT-prior-candidate.txt"]
+readme = "README.md"
+keywords = ["postgresql", "supabase", "security", "rls"]
+classifiers = ["Programming Language :: Python :: 3", "Development Status :: 4 - Beta"]
+dependencies = ["pglast==7.25", "psycopg[binary]>=3.2,<4"]
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "build>=1,<2"]
+[project.scripts]
+rage-guard = "rage_guard.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+
+[project.urls]
+Repository = "https://github.com/Cedarlink/rage-guard"
+Issues = "https://github.com/Cedarlink/rage-guard/issues"

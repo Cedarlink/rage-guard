@@ -1,0 +1,470 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "RAGE GUARD 0.1.0 (runtime-Linux-x86_64-cp3.12.14)",
+  "documentNamespace": "https://github.com/Cedarlink/rage-guard/sbom/7c3a8d31c578039fcd1b7e273746a439cd05d1c72a8790761c2067a16afc6bf1",
+  "creationInfo": {
+    "created": "2026-12-13T20:55:10Z",
+    "creators": [
+      "Tool: rage-guard-generate-sbom"
+    ]
+  },
+  "packages": [
+    {
+      "name": "rage-guard",
+      "SPDXID": "SPDXRef-rage-guard",
+      "versionInfo": "0.1.0",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "GPL-3.0-or-later",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/rage-guard@0.1.0"
+        }
+      ]
+    },
+    {
+      "name": "pglast",
+      "SPDXID": "SPDXRef-pglast",
+      "versionInfo": "7.25",
+      "downloadLocation": "https://pypi.org/project/pglast/7.25/",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "GPL-3.0-or-later",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/pglast@7.25"
+        }
+      ]
+    },
+    {
+      "name": "psycopg",
+      "SPDXID": "SPDXRef-psycopg",
+      "versionInfo": "3.3.10",
+      "downloadLocation": "https://pypi.org/project/psycopg/3.3.10/",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "LGPL-3.0-only",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/psycopg@3.3.10"
+        }
+      ]
+    },
+    {
+      "name": "psycopg-binary",
+      "SPDXID": "SPDXRef-psycopg-binary",
+      "versionInfo": "3.3.10",
+      "downloadLocation": "https://pypi.org/project/psycopg-binary/3.3.10/",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "LGPL-3.0-only",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/psycopg-binary@3.3.10"
+        }
+      ]
+    },
+    {
+      "name": "typing-extensions",
+      "SPDXID": "SPDXRef-typing-extensions",
+      "versionInfo": "4.16.0",
+      "downloadLocation": "https://pypi.org/project/typing-extensions/4.16.0/",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "PSF-2.0",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/typing-extensions@4.16.0"
+        }
+      ]
+    },
+    {
+      "name": "libpg_query",
+      "SPDXID": "SPDXRef-libpg-query",
+      "versionInfo": "6.2.5",
+      "downloadLocation": "https://github.com/pganalyze/libpg_query",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "BSD-3-Clause",
+      "copyrightText": "NOASSERTION",
+      "comment": "Compiled into pglast. For pglast 7.25, libpg_query version comes from the upstream sdist Makefile."
+    },
+    {
+      "name": "PostgreSQL parser sources",
+      "SPDXID": "SPDXRef-postgresql-parser",
+      "versionInfo": "17.7",
+      "downloadLocation": "https://www.postgresql.org/ftp/source/",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "PostgreSQL",
+      "copyrightText": "NOASSERTION",
+      "comment": "Grammar version reported by the installed pglast parser, not a PostgreSQL server package."
+    },
+    {
+      "name": "protobuf-c",
+      "SPDXID": "SPDXRef-protobuf-c",
+      "versionInfo": "1.4.0",
+      "downloadLocation": "https://github.com/protobuf-c/protobuf-c/tree/v1.4.0",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "BSD-2-Clause",
+      "copyrightText": "NOASSERTION",
+      "comment": "Version declared in the pglast 7.25 sdist's vendored header."
+    },
+    {
+      "name": "libcom_err-2abe824b.so.2.1",
+      "SPDXID": "SPDXRef-native-5426dcb54dd01c9eedda05e2",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "5426dcb54dd01c9eedda05e2179f0e47114e8b48a534ffe9e94916e79471b257"
+        }
+      ],
+      "comment": "Binary from the installed wheel. Exact upstream version and license need upstream evidence."
+    },
+    {
+      "name": "libcom_err-55c5739a.so.3.0",
+      "SPDXID": "SPDXRef-native-c4455194ec84307401ae1dc0",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "c4455194ec84307401ae1dc0049e53703d383c1f1094e613e4a54b19f90094e3"
+        }
+      ],
+      "comment": "Binary from the installed wheel. Exact upstream version and license need upstream evidence."
+    },
+    {
+      "name": "libcrypt-bc2db45e.so.1",
+      "SPDXID": "SPDXRef-native-e2a6f6ff300e287a60dfc0c6",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "e2a6f6ff300e287a60dfc0c6fdb76ee01e333068df7c60b4e87453d942ccda65"
+        }
+      ],
+      "comment": "Binary from the installed wheel. Exact upstream version and license need upstream evidence."
+    },
+    {
+      "name": "libcrypto-68d0580c.so.3",
+      "SPDXID": "SPDXRef-native-d51b9316bcdaed684fc8e7f8",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "d51b9316bcdaed684fc8e7f852ffa1efc18aad73ffe20d58c7b42690c58b2f82"
+        }
+      ],
+      "comment": "Binary from the installed wheel. Exact upstream version and license need upstream evidence."
+    },
+    {
+      "name": "libgssapi_krb5-923083ce.so.2.2",
+      "SPDXID": "SPDXRef-native-7355c441d02abe41d34959c6",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "7355c441d02abe41d34959c6f51caa5fac17014799935673ad3cb987b03226e4"
+        }
+      ],
+      "comment": "Binary from the installed wheel. Exact upstream version and license need upstream evidence."
+    },
+    {
+      "name": "libk5crypto-459efceb.so.3.1",
+      "SPDXID": "SPDXRef-native-f4901987c99506969fb156c4",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "f4901987c99506969fb156c455d3774fad5aad7bff950fd572dfab8a59a901a6"
+        }
+      ],
+      "comment": "Binary from the installed wheel. Exact upstream version and license need upstream evidence."
+    },
+    {
+      "name": "libkeyutils-dfe70bd6.so.1.5",
+      "SPDXID": "SPDXRef-native-c29e41b03cf4b2dffbfb4960",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "c29e41b03cf4b2dffbfb4960946e2b42f82c0ca5d53d231d3f0fc597ba274488"
+        }
+      ],
+      "comment": "Binary from the installed wheel. Exact upstream version and license need upstream evidence."
+    },
+    {
+      "name": "libkrb5-f18b4d11.so.3.3",
+      "SPDXID": "SPDXRef-native-066e6f8c94967fa3f91f0c72",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "066e6f8c94967fa3f91f0c723834bde429a18a387e8ec791d34ac56c05bf975b"
+        }
+      ],
+      "comment": "Binary from the installed wheel. Exact upstream version and license need upstream evidence."
+    },
+    {
+      "name": "libkrb5support-93fbab13.so.0.1",
+      "SPDXID": "SPDXRef-native-3404c3db9216ffbbe10f13e5",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "3404c3db9216ffbbe10f13e5b65b122e1ac6744082c639891f69f0ef28711a2f"
+        }
+      ],
+      "comment": "Binary from the installed wheel. Exact upstream version and license need upstream evidence."
+    },
+    {
+      "name": "liblber-7b3e3cc5.so.2.0.200",
+      "SPDXID": "SPDXRef-native-42e1b323980f325b3fc45b88",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "42e1b323980f325b3fc45b888d026a8fd8cb669997b54885f863f50e48f8f6ef"
+        }
+      ],
+      "comment": "Binary from the installed wheel. Exact upstream version and license need upstream evidence."
+    },
+    {
+      "name": "libldap-fb847fea.so.2.0.200",
+      "SPDXID": "SPDXRef-native-555d2a4db01a81672a64b186",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "555d2a4db01a81672a64b186e4850af4ce9fde08ebd1e18e55f2b12fe69ea777"
+        }
+      ],
+      "comment": "Binary from the installed wheel. Exact upstream version and license need upstream evidence."
+    },
+    {
+      "name": "libpq-2d6290c1.so.5.18",
+      "SPDXID": "SPDXRef-native-4850256b2fbc553e29412691",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "4850256b2fbc553e29412691183f26a895a9066aa08cc89efd9a82a9bd667ad6"
+        }
+      ],
+      "comment": "Binary from the installed wheel. Exact upstream version and license need upstream evidence."
+    },
+    {
+      "name": "libsasl2-84219a89.so.3.0.0",
+      "SPDXID": "SPDXRef-native-a01821d4716316892f287516",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "a01821d4716316892f28751616ad586f679ec66bc18a775205e1a0fab579f00b"
+        }
+      ],
+      "comment": "Binary from the installed wheel. Exact upstream version and license need upstream evidence."
+    },
+    {
+      "name": "libssl-aac218c3.so.3",
+      "SPDXID": "SPDXRef-native-76db0a81056fb461eac2de9d",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "76db0a81056fb461eac2de9da90c3e0da5334c605b5bef4d46fcfcb7703bac92"
+        }
+      ],
+      "comment": "Binary from the installed wheel. Exact upstream version and license need upstream evidence."
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-rage-guard"
+    },
+    {
+      "spdxElementId": "SPDXRef-rage-guard",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-pglast"
+    },
+    {
+      "spdxElementId": "SPDXRef-rage-guard",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-psycopg"
+    },
+    {
+      "spdxElementId": "SPDXRef-psycopg",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-psycopg-binary"
+    },
+    {
+      "spdxElementId": "SPDXRef-psycopg",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-typing-extensions"
+    },
+    {
+      "spdxElementId": "SPDXRef-pglast",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-libpg-query"
+    },
+    {
+      "spdxElementId": "SPDXRef-libpg-query",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-postgresql-parser"
+    },
+    {
+      "spdxElementId": "SPDXRef-libpg-query",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-protobuf-c"
+    },
+    {
+      "spdxElementId": "SPDXRef-psycopg-binary",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-native-5426dcb54dd01c9eedda05e2"
+    },
+    {
+      "spdxElementId": "SPDXRef-psycopg-binary",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-native-c4455194ec84307401ae1dc0"
+    },
+    {
+      "spdxElementId": "SPDXRef-psycopg-binary",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-native-e2a6f6ff300e287a60dfc0c6"
+    },
+    {
+      "spdxElementId": "SPDXRef-psycopg-binary",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-native-d51b9316bcdaed684fc8e7f8"
+    },
+    {
+      "spdxElementId": "SPDXRef-psycopg-binary",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-native-7355c441d02abe41d34959c6"
+    },
+    {
+      "spdxElementId": "SPDXRef-psycopg-binary",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-native-f4901987c99506969fb156c4"
+    },
+    {
+      "spdxElementId": "SPDXRef-psycopg-binary",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-native-c29e41b03cf4b2dffbfb4960"
+    },
+    {
+      "spdxElementId": "SPDXRef-psycopg-binary",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-native-066e6f8c94967fa3f91f0c72"
+    },
+    {
+      "spdxElementId": "SPDXRef-psycopg-binary",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-native-3404c3db9216ffbbe10f13e5"
+    },
+    {
+      "spdxElementId": "SPDXRef-psycopg-binary",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-native-42e1b323980f325b3fc45b88"
+    },
+    {
+      "spdxElementId": "SPDXRef-psycopg-binary",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-native-555d2a4db01a81672a64b186"
+    },
+    {
+      "spdxElementId": "SPDXRef-psycopg-binary",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-native-4850256b2fbc553e29412691"
+    },
+    {
+      "spdxElementId": "SPDXRef-psycopg-binary",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-native-a01821d4716316892f287516"
+    },
+    {
+      "spdxElementId": "SPDXRef-psycopg-binary",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-native-76db0a81056fb461eac2de9d"
+    }
+  ],
+  "comment": "Installed dependency snapshot. CI tooling and unknown component identities are outside scope. The development snapshot also includes the dev extra and build backend."
+}

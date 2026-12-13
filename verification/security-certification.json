@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-13",
+  "pip_audit": {
+    "packages_checked": 63,
+    "known_vulnerabilities": 0,
+    "skipped": [
+      "rage-guard"
+    ]
+  },
+  "bandit_runtime_findings": 0,
+  "bandit_reviewed_helper_findings": {
+    "count": 9,
+    "ids": [
+      "B404",
+      "B603",
+      "B607"
+    ],
+    "disposition": "Intentional no-shell subprocess calls to npm-installed Node parser or newly installed wheel. Development helper paths and executables must be trusted."
+  },
+  "secret_review": "Synthetic disposable database password references, SBOM binary hashes, source hashes, and prior scan records. No live credential identified.",
+  "secret_review_paths": {
+    ".github/workflows/ci.yml": 2,
+    "verification/runtime.spdx.json": 14,
+    "verification/security.json": 1,
+    "verification/source-manifest.json": 32
+  },
+  "driver_error_redaction": "PASS. Synthetic DSN and error text absent from combined output, exit 2.",
+  "actionlint": "PASS for local workflow definitions; checked locally.",
+  "spdx_schema": "PASS. SPDX 2.3 JSON schema and relationship IDs checked.",
+  "git_history": "Unborn repository; no existing commit objects or refs."
+}

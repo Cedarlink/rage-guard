@@ -1,0 +1,10 @@
+name: Rule proposal
+description: Propose a detection rule or coverage improvement
+body:
+  - type: textarea
+    id: case
+    attributes:
+      label: Defensive use case, expected finding and safe counterexample
+      description: Use invented names and data. Report vulnerabilities privately using SECURITY.md.
+    validations:
+      required: true
