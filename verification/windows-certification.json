@@ -1,0 +1,287 @@
+{
+  "status": "pass",
+  "scope": "Native Windows x64 with disposable loopback PostgreSQL",
+  "runtime_and_test_sources_unchanged_between_runs": true,
+  "runs": [
+    {
+      "run_id": 49169295665,
+      "url": "https://github.com/Cedarlink/rage-guard/actions/runs/49169295665",
+      "commit": "2cff711c8bf5d896e7efc66ef1f97e3323a1237f",
+      "conclusion": "failure"
+    },
+    {
+      "run_id": 49170134205,
+      "url": "https://github.com/Cedarlink/rage-guard/actions/runs/49170134205",
+      "commit": "9d1296e8d510704b440801a0117818ee248ef417",
+      "conclusion": "success"
+    }
+  ],
+  "initial_fixture_failures": [
+    {
+      "python_minor": "3.12",
+      "postgresql_version": "15.20",
+      "runner": "Microsoft Windows Server 2025 x64",
+      "runner_build": "10.0.26100",
+      "job_id": 151256097138,
+      "job_url": "https://github.com/Cedarlink/rage-guard/actions/runs/49169295665/job/151256097138",
+      "conclusion": "failure",
+      "failure": "PostgreSQL initdb.exe exited with Windows STATUS_DLL_NOT_FOUND (0xC0000135) before tests."
+    },
+    {
+      "python_minor": "3.12",
+      "postgresql_version": "16.16",
+      "runner": "Microsoft Windows Server 2025 x64",
+      "runner_build": "10.0.26100",
+      "job_id": 151256097111,
+      "job_url": "https://github.com/Cedarlink/rage-guard/actions/runs/49169295665/job/151256097111",
+      "conclusion": "failure",
+      "failure": "PostgreSQL initdb.exe exited with Windows STATUS_DLL_NOT_FOUND (0xC0000135) before tests."
+    },
+    {
+      "python_minor": "3.12",
+      "postgresql_version": "17.12",
+      "runner": "Microsoft Windows Server 2025 x64",
+      "runner_build": "10.0.26100",
+      "job_id": 151256097006,
+      "job_url": "https://github.com/Cedarlink/rage-guard/actions/runs/49169295665/job/151256097006",
+      "conclusion": "failure",
+      "failure": "PostgreSQL initdb.exe exited with Windows STATUS_DLL_NOT_FOUND (0xC0000135) before tests."
+    },
+    {
+      "python_minor": "3.13",
+      "postgresql_version": "15.20",
+      "runner": "Microsoft Windows Server 2025 x64",
+      "runner_build": "10.0.26100",
+      "job_id": 151256097033,
+      "job_url": "https://github.com/Cedarlink/rage-guard/actions/runs/49169295665/job/151256097033",
+      "conclusion": "failure",
+      "failure": "PostgreSQL initdb.exe exited with Windows STATUS_DLL_NOT_FOUND (0xC0000135) before tests."
+    },
+    {
+      "python_minor": "3.13",
+      "postgresql_version": "16.16",
+      "runner": "Microsoft Windows Server 2025 x64",
+      "runner_build": "10.0.26100",
+      "job_id": 151256097200,
+      "job_url": "https://github.com/Cedarlink/rage-guard/actions/runs/49169295665/job/151256097200",
+      "conclusion": "failure",
+      "failure": "PostgreSQL initdb.exe exited with Windows STATUS_DLL_NOT_FOUND (0xC0000135) before tests."
+    },
+    {
+      "python_minor": "3.13",
+      "postgresql_version": "17.12",
+      "runner": "Microsoft Windows Server 2025 x64",
+      "runner_build": "10.0.26100",
+      "job_id": 151256097184,
+      "job_url": "https://github.com/Cedarlink/rage-guard/actions/runs/49169295665/job/151256097184",
+      "conclusion": "failure",
+      "failure": "PostgreSQL initdb.exe exited with Windows STATUS_DLL_NOT_FOUND (0xC0000135) before tests."
+    }
+  ],
+  "successful_cells": [
+    {
+      "run_id": 49169295665,
+      "commit": "2cff711c8bf5d896e7efc66ef1f97e3323a1237f",
+      "python_minor": "3.11",
+      "postgresql_version": "15.20",
+      "runner": "Microsoft Windows Server 2025 x64",
+      "runner_build": "10.0.26100",
+      "job_id": 151256097041,
+      "job_url": "https://github.com/Cedarlink/rage-guard/actions/runs/49169295665/job/151256097041",
+      "conclusion": "success",
+      "python": "3.11.9",
+      "tests": 58,
+      "skips": 0,
+      "ntfs_junction": "pass",
+      "postgresql_archive_sha256": "d98c5e3d41f7102c213108abb4113db1ef85d7a47f6c1857cba3bf538ce93115",
+      "artifact_zip_sha256": "9b9fded48bc6fc0abb4471c51618545b7bd966733d4f2b5b0d239a052a181ca3",
+      "evidence_sha256": "477ff664e67e8afbb0e12cbcf2c691cf60cc2909be04c436af59a99a3dc9ace4",
+      "artifacts": {
+        "rage_guard-0.1.0-py3-none-any.whl": "fd8ae49f9d88f48cbadff627999af9bc5a96d6ae776acd955014b21f0fc3b6f5",
+        "rage_guard-0.1.0.tar.gz": "f54deef4dc944aa303930ad79941cc26e1f42835066eb5622dbb01304ef47db3"
+      }
+    },
+    {
+      "run_id": 49169295665,
+      "commit": "2cff711c8bf5d896e7efc66ef1f97e3323a1237f",
+      "python_minor": "3.11",
+      "postgresql_version": "16.16",
+      "runner": "Microsoft Windows Server 2025 x64",
+      "runner_build": "10.0.26100",
+      "job_id": 151256097047,
+      "job_url": "https://github.com/Cedarlink/rage-guard/actions/runs/49169295665/job/151256097047",
+      "conclusion": "success",
+      "python": "3.11.9",
+      "tests": 58,
+      "skips": 0,
+      "ntfs_junction": "pass",
+      "postgresql_archive_sha256": "77dd8768251d210428309a57c5619be138fbb9c8b59f8ba2358e9e13394fd94a",
+      "artifact_zip_sha256": "7d6318ca56619f55b4dcc8a6c49fcfc97277b95fc104dd8452ee63512569cd28",
+      "evidence_sha256": "84a4488e053a08dead18133bce1062b0ade6d093057744e6fab28738335d7d93",
+      "artifacts": {
+        "rage_guard-0.1.0-py3-none-any.whl": "dee5300792ddebbcd8ddee5f93cb4769a80ccea9c41996802bcaf615066e0ad7",
+        "rage_guard-0.1.0.tar.gz": "7301d9438208655fcfc805fd2002553ed81995dcdf702b7d7b4c7671c915c437"
+      }
+    },
+    {
+      "run_id": 49169295665,
+      "commit": "2cff711c8bf5d896e7efc66ef1f97e3323a1237f",
+      "python_minor": "3.11",
+      "postgresql_version": "17.12",
+      "runner": "Microsoft Windows Server 2025 x64",
+      "runner_build": "10.0.26100",
+      "job_id": 151256096886,
+      "job_url": "https://github.com/Cedarlink/rage-guard/actions/runs/49169295665/job/151256096886",
+      "conclusion": "success",
+      "python": "3.11.9",
+      "tests": 58,
+      "skips": 0,
+      "ntfs_junction": "pass",
+      "postgresql_archive_sha256": "7abb702ed3b9b82fe2807e48938f53638ee61f91f9f79454895c28b9205b956a",
+      "artifact_zip_sha256": "3adcc5f814a55d11c2f1eb1838f03a4597c49e88054c873f91e8d5432d4bd546",
+      "evidence_sha256": "9d733af1dc19831b2b5412906bf544027e09c52312f853e2c7ead383a07d8946",
+      "artifacts": {
+        "rage_guard-0.1.0-py3-none-any.whl": "ba7ada95cb087cc0d50dbe9a7125b41aa5181f902cbe3dda1ee007b1ccd53324",
+        "rage_guard-0.1.0.tar.gz": "d697bcf72754249f0aca5b8bff183f8ac1a8fe3a10b0d12811232ded8912e473"
+      }
+    },
+    {
+      "run_id": 49170134205,
+      "commit": "9d1296e8d510704b440801a0117818ee248ef417",
+      "python_minor": "3.12",
+      "postgresql_version": "15.20",
+      "runner": "Microsoft Windows Server 2025 x64",
+      "runner_build": "10.0.26100",
+      "job_id": 151258766648,
+      "job_url": "https://github.com/Cedarlink/rage-guard/actions/runs/49170134205/job/151258766648",
+      "conclusion": "success",
+      "python": "3.12.10",
+      "tests": 58,
+      "skips": 0,
+      "ntfs_junction": "pass",
+      "postgresql_archive_sha256": "d98c5e3d41f7102c213108abb4113db1ef85d7a47f6c1857cba3bf538ce93115",
+      "artifact_zip_sha256": "53e939b595ef29477eee11e6cb56bfc444e2ece5630ed4258d039f24d42683d3",
+      "evidence_sha256": "1697d597ab432656c65c8ef924c2de08fab73cda9fef31ba76c8aa1fe61a7fc6",
+      "artifacts": {
+        "rage_guard-0.1.0-py3-none-any.whl": "d93db63edd962641bd5d9d353967ff2bb47926b69f719028ff7f1f4b9bcf7dec",
+        "rage_guard-0.1.0.tar.gz": "b487a59418d8cb2393e2854d6085fc954b2d29cc30b7c18d6253f55e427d3947"
+      },
+      "fixture_python": "3.11.9"
+    },
+    {
+      "run_id": 49170134205,
+      "commit": "9d1296e8d510704b440801a0117818ee248ef417",
+      "python_minor": "3.12",
+      "postgresql_version": "16.16",
+      "runner": "Microsoft Windows Server 2025 x64",
+      "runner_build": "10.0.26100",
+      "job_id": 151258766232,
+      "job_url": "https://github.com/Cedarlink/rage-guard/actions/runs/49170134205/job/151258766232",
+      "conclusion": "success",
+      "python": "3.12.10",
+      "tests": 58,
+      "skips": 0,
+      "ntfs_junction": "pass",
+      "postgresql_archive_sha256": "77dd8768251d210428309a57c5619be138fbb9c8b59f8ba2358e9e13394fd94a",
+      "artifact_zip_sha256": "c9e98e7f2a6fa92242487a8b5aecd1c7d0b283ebb32c565390d3a1e9ef5c9724",
+      "evidence_sha256": "5148ba32c0cc0149c8ac2abc1557b00a34821f50d80a03fb98526e7017d5eb81",
+      "artifacts": {
+        "rage_guard-0.1.0-py3-none-any.whl": "14846648660b0c67e365efa15a1def31287006ee4ab09e9286cd808033a7ac2d",
+        "rage_guard-0.1.0.tar.gz": "c029dfdb7a58b859a91e188250aa4a741f10dc2459424116a3548b458998492b"
+      },
+      "fixture_python": "3.11.9"
+    },
+    {
+      "run_id": 49170134205,
+      "commit": "9d1296e8d510704b440801a0117818ee248ef417",
+      "python_minor": "3.12",
+      "postgresql_version": "17.12",
+      "runner": "Microsoft Windows Server 2025 x64",
+      "runner_build": "10.0.26100",
+      "job_id": 151258766676,
+      "job_url": "https://github.com/Cedarlink/rage-guard/actions/runs/49170134205/job/151258766676",
+      "conclusion": "success",
+      "python": "3.12.10",
+      "tests": 58,
+      "skips": 0,
+      "ntfs_junction": "pass",
+      "postgresql_archive_sha256": "7abb702ed3b9b82fe2807e48938f53638ee61f91f9f79454895c28b9205b956a",
+      "artifact_zip_sha256": "bddcb078e01a86e4b3485e26f96ecc3b15218056aed34d42b4054c531fb3629d",
+      "evidence_sha256": "0b3dda2efca5a83f774e16f230b6bc5af6ddc4118fa651d0713582e4e69c1e2f",
+      "artifacts": {
+        "rage_guard-0.1.0-py3-none-any.whl": "d4b3f6a065ec70d9a23c664a4388a141999fd330d275eb76e2dd6fc39d5c546f",
+        "rage_guard-0.1.0.tar.gz": "cbbd6e19017859fb76283b9a65dddc704497da4f1dd64f956eb126cce760f635"
+      },
+      "fixture_python": "3.11.9"
+    },
+    {
+      "run_id": 49170134205,
+      "commit": "9d1296e8d510704b440801a0117818ee248ef417",
+      "python_minor": "3.13",
+      "postgresql_version": "15.20",
+      "runner": "Microsoft Windows Server 2025 x64",
+      "runner_build": "10.0.26100",
+      "job_id": 151258766587,
+      "job_url": "https://github.com/Cedarlink/rage-guard/actions/runs/49170134205/job/151258766587",
+      "conclusion": "success",
+      "python": "3.13.17",
+      "tests": 58,
+      "skips": 0,
+      "ntfs_junction": "pass",
+      "postgresql_archive_sha256": "d98c5e3d41f7102c213108abb4113db1ef85d7a47f6c1857cba3bf538ce93115",
+      "artifact_zip_sha256": "873c1f1c3494911e83a1e9b916bbbc9daab5d0eee1241e22aaf1a43dc9ebc966",
+      "evidence_sha256": "56760e6523b657e6d1e2ac5da69f2a5d71a1901c4d6467f6d480ab9dee5dcf23",
+      "artifacts": {
+        "rage_guard-0.1.0-py3-none-any.whl": "2234e8294d4713b30c50a8ca31e5ef18880c9089e8241db854e41f7e44e84100",
+        "rage_guard-0.1.0.tar.gz": "9f3e321e8c7e96caca23fe5a8735cd9e4620a2ac8d48ccbaf6986d8e89d675f8"
+      },
+      "fixture_python": "3.11.9"
+    },
+    {
+      "run_id": 49170134205,
+      "commit": "9d1296e8d510704b440801a0117818ee248ef417",
+      "python_minor": "3.13",
+      "postgresql_version": "16.16",
+      "runner": "Microsoft Windows Server 2025 x64",
+      "runner_build": "10.0.26100",
+      "job_id": 151258766615,
+      "job_url": "https://github.com/Cedarlink/rage-guard/actions/runs/49170134205/job/151258766615",
+      "conclusion": "success",
+      "python": "3.13.17",
+      "tests": 58,
+      "skips": 0,
+      "ntfs_junction": "pass",
+      "postgresql_archive_sha256": "77dd8768251d210428309a57c5619be138fbb9c8b59f8ba2358e9e13394fd94a",
+      "artifact_zip_sha256": "de81c8b364c89ef47aa71edf48abb5e66ddf06cd726c3f3ee6ea2899b8d0973f",
+      "evidence_sha256": "82208611b3df0160d26b817fc5460e6c863dff6868e0411d1984d9fe90b78591",
+      "artifacts": {
+        "rage_guard-0.1.0-py3-none-any.whl": "bd973995991ce113d14200da7e75b395afce3f9599fd528c58e9651b3f35b752",
+        "rage_guard-0.1.0.tar.gz": "0cd5784fa85ffb4d8bf215ce683ffdf67304bd32822b68cafd32696f0a6b4745"
+      },
+      "fixture_python": "3.11.9"
+    },
+    {
+      "run_id": 49170134205,
+      "commit": "9d1296e8d510704b440801a0117818ee248ef417",
+      "python_minor": "3.13",
+      "postgresql_version": "17.12",
+      "runner": "Microsoft Windows Server 2025 x64",
+      "runner_build": "10.0.26100",
+      "job_id": 151258766611,
+      "job_url": "https://github.com/Cedarlink/rage-guard/actions/runs/49170134205/job/151258766611",
+      "conclusion": "success",
+      "python": "3.13.17",
+      "tests": 58,
+      "skips": 0,
+      "ntfs_junction": "pass",
+      "postgresql_archive_sha256": "7abb702ed3b9b82fe2807e48938f53638ee61f91f9f79454895c28b9205b956a",
+      "artifact_zip_sha256": "ff987b71976c7632e9aee334f5db809d99183bc4b307b8f6b8509ce784b11d72",
+      "evidence_sha256": "8384fc4f406e41067370f7fff989f7b37277d6e68d2b59ec0f376caae10412df",
+      "artifacts": {
+        "rage_guard-0.1.0-py3-none-any.whl": "b415d446086d0366c4472510eb8ff3facc84951f370cb8a1cc9d96a97222fe9a",
+        "rage_guard-0.1.0.tar.gz": "68097993a3f518d9a21c709eb1bcc1cb473e926b0c8572503fd6468bf18c0905"
+      },
+      "fixture_python": "3.11.9"
+    }
+  ]
+}

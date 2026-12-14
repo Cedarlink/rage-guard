@@ -1,0 +1,41 @@
+{
+  "timestamp_utc": "20261214T103827Z",
+  "scope": "fresh disposable Supabase project",
+  "application_version": "0.1.0",
+  "driver_version": "3.3.10",
+  "tls_mode": "verify-full",
+  "routes": {
+    "direct": {
+      "status": "blocked",
+      "reason": "native_ipv6_unreachable"
+    },
+    "session-pooler": {
+      "status": "pass",
+      "tls": "hostname_and_ca_verified",
+      "least_privilege": "pass",
+      "exit_code": 0,
+      "application_audit": "pass",
+      "read_only_write_rejection": "pass",
+      "timeout": "pass",
+      "rollback_recovery": "pass"
+    },
+    "transaction-pooler": {
+      "status": "pass",
+      "tls": "hostname_and_ca_verified",
+      "least_privilege": "pass",
+      "exit_code": 0,
+      "application_audit": "pass",
+      "read_only_write_rejection": "pass",
+      "timeout": "pass",
+      "rollback_recovery": "pass"
+    }
+  },
+  "server_version": "17.12",
+  "fixture": "removed",
+  "rls": {
+    "tenant_a": "pass",
+    "tenant_b": "pass",
+    "missing_claim": "pass",
+    "auth_context": "synthetic SQL claims through auth.uid()"
+  }
+}

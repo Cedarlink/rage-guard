@@ -9,7 +9,7 @@
   ".github/workflows/platforms.yml": "81a03110b3a77a8ee0e9d33014504e3d82df2d5dc81351da6fd560a4a75a15ca",
   ".github/workflows/windows-certification.yml": "2873bf8cc39db9a179c2ed0c10f03190ee13deb0042a3bbc9ff8ff03034d28a4",
   ".gitignore": "f866a4845250775de39421cefa97ddc35abe4db058280a6424f848f03250be9d",
-  "CHANGELOG.md": "b890798a5128d7e79d02a875cf3ee4a4bc7425f9707d0904f2a7994d58fa996a",
+  "CHANGELOG.md": "3265eab81d16835594945de98f0d613ae3858cb77d7b1afc938eb6f458b9b6b0",
   "CODE_OF_CONDUCT.md": "b0cbaaaaf2d1b8dc60eb12797e8f83d15c9b75527ec1fbb92c3e300051cd2ce6",
   "CONTRIBUTING.md": "402ffa78de1dfc49e8ae45be0cef6c0e90581c40cebb3085824e41698de18eb5",
   "COPYRIGHT.md": "342b1fa8274a064582b8a2c4bec70850dbb8506bcd47219df76ead1fd489b887",
@@ -22,7 +22,7 @@
   "branding/banner.svg": "fdca2ff6f8ad2232d73d281adcdb0b6d8f273d8bc0c8d81c610b4cb565a52356",
   "docs/ARCHITECTURE.md": "b3208e1cdf8228b6c25011448754f097a7c44d7bcdc3bb64707656b3a55cbb51",
   "docs/CODEX-OSS-READINESS.md": "a7261d879f6c7054dddc5d11f3e97f4e657decf52c491a554492974af876c271",
-  "docs/COMPATIBILITY.md": "51b92248a8ef4e9f24055362ee3f004ffcbadaa12f76c395859a582e36a28794",
+  "docs/COMPATIBILITY.md": "279e575c39eb5b312a9997985f1f4bc17b4ec3b3cf7080216f489fcf8123696b",
   "docs/EXTERNAL-VERIFICATION.md": "1119c4ae35ed2e91ed72e0662af6e9f02ead61334fe6aaa1f2faac8b3da101fc",
   "docs/FINAL-BLOCKERS.md": "7fbd1af7b07ae3489fce1e887da886e9bf61b0d71defc263bf4f5ce8a6055930",
   "docs/HOSTED-SUPABASE.md": "bd0b0b75b07519f3cd3d8ee5f276f27d84bcde64ef017d81dc36174f0ef891b6",
@@ -33,7 +33,7 @@
   "docs/OWNER-VERIFICATION.md": "4187d35f795d05b2532495c6107d11939c9874685d218ddda9d0886ed6a3f253",
   "docs/PUBLICATION.md": "13d05b8ee5ffd9f0dd5ce70e9385bc1acd5612e71007f70b28ab773a4e6dc803",
   "docs/QUICKSTART.md": "8bfd34c4f3220359eab874ee49c10896aff0f68d4d113e895b73f373b8b904be",
-  "docs/RELEASE-READINESS.md": "7c33e355d2323b299a298c04c18de598a9c90bbee7233e8c87657539b2712e65",
+  "docs/RELEASE-READINESS.md": "2327db76af03dfb6dfa7d23fe90117aa5569d7ba707ea5e23ca6a04f1ae1676f",
   "docs/RESEARCH.md": "a4cd64e4339bf77f4d5a0743aeb2c785965581990ac43666d574471793c30106",
   "docs/RULES.md": "1a903a169acdfea36b7809e202026abd704625c040c44601c5d2cc224981f457",
   "docs/SECURITY-REVIEW.md": "2a5998c882b1b7440c9149de1ec60d87be1b54f4aa28703ff78933cddefcc09f",
@@ -64,6 +64,7 @@
   "verification/blocker-audits.json": "3d9d8bea409cbcf054643144f277ae40a5023d65aa6e2d5faa1d43c72ad92f2b",
   "verification/development-final-blocker.spdx.json": "530e2da9616e418355cfc63cfec847ee6c66aff136b5a097b57e2e27f454826e",
   "verification/development-release.spdx.json": "d88467ae4cb0370df8e3abf7f0e49c514d27f8afba76d0745168ff240e7bc2b3",
+  "verification/hosted-supabase-poolers.json": "1d5032290df00d2dab00b09ead23c46070f0c5ad0482de50f51adbc1fc034df8",
   "verification/matrix-certification.json": "bd4298a83609e7b0a1901ae5c34fe86ed7eaf08a7ab2e43c4e8138a2edf4a183",
   "verification/matrix.json": "1b5fd16955ed0266e6b6265a22b6b6880958075fda2542b3aa2beae530637ac2",
   "verification/native-harness-linux.json": "62ad247b784f0019717c429154765de4dbe5061d1e64811f9cdf3ff929dd8c35",
@@ -83,5 +84,6 @@
   "verification/security.json": "d64d22dc1421bd6991b08718e992728810b76eac051a7d9352a0499581188a0c",
   "verification/source-manifest-original.json": "31d2dbd3725cb8d21ec752d262bf1e525a781d85b1004e35d6ce12100878db15",
   "verification/supabase-certification.json": "d957ced5b759caf1e4f7c134847742679ab69f33e89901c0ff267f9eaf7c851a",
-  "verification/supabase.json": "b57d6032efa1de899ecc352885c993a642a9c039d796e069b9c6fe8d0ba83683"
+  "verification/supabase.json": "b57d6032efa1de899ecc352885c993a642a9c039d796e069b9c6fe8d0ba83683",
+  "verification/windows-certification.json": "bd91f941013b28f590a65285916098c397443a9eec6e912eed1d14f6aa8fee43"
 }
